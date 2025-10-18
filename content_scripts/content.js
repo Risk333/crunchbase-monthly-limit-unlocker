@@ -1,6 +1,7 @@
 const removePaywall = () => {
+    // Target the specific paywall element that contains "reached your monthly limit"
     const paywall = document.querySelector('paywall');
-    if (paywall) {
+    if (paywall && paywall.textContent.includes("reached your monthly limit")) {
         paywall.remove();
     }
 };

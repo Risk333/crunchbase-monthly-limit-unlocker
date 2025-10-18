@@ -1,12 +1,16 @@
 # Crunchbase - Monthly Limit Unlocker
 
-[![Extension's Mozilla Rating](https://img.shields.io/amo/rating/futurecollab?color=green&label=Mozilla%20Rating&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/futurecollab/)
-[![Extension's Mozilla users](https://img.shields.io/amo/users/futurecollab?label=Mozilla%20Users&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/futurecollab/)
+[![Extension's Mozilla Rating](https://img.shields.io/amo/rating/crunchbasemonthlylimitunlocker?color=green&label=Mozilla%20Rating&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
+[![Extension's Mozilla users](https://img.shields.io/amo/users/crunchbasemonthlylimitunlocker?label=Mozilla%20Users&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
 [![Licence](https://img.shields.io/github/license/Risk333/crunchbase-monthly-limit-unlocker)](https://github.com/Risk333/crunchbase-monthly-limit-unlocker/blob/main/LICENSE.md)
 
-This extension removes the monthly viewing limit on Crunchbase for users with free accounts on both Firefox for Android and desktop.
+This extension removes the monthly viewing limit on Crunchbase for users with free accounts. It works on both Firefox for Android and Firefox for Desktop.
 
-NOTE: This extension is mainly for firefox android, since I don't know to remove source page html elements in it!
+I know this extension is quite basic - I personally only use Firefox, so I’ve published it exclusively on the Firefox Add-ons store.
+
+If you’d like to use it on other browsers, feel free to port it yourself (it’s pretty easy!), or just open an issue on the GitHub repo.
+
+NOTE: This extension is primarily built for Firefox on Android, since I don't know to remove HTML elements directly  from source page there!
 
 ## Requirements
 
@@ -14,7 +18,7 @@ NOTE: This extension is mainly for firefox android, since I don't know to remove
 
 ## Features
 
-- It removes the monthly limit on Crunchbase for users on free accounts.
+- Removes the monthly viewing limit on Crunchbase for free account users.
 
 ## Installation
 
