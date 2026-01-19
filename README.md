@@ -1,36 +1,41 @@
 # Crunchbase - Monthly Limit Unlocker
 
-[![Extension's Mozilla Rating](https://img.shields.io/amo/rating/crunchbasemonthlylimitunlocker?color=green&label=Mozilla%20Rating&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
-[![Extension's Mozilla users](https://img.shields.io/amo/users/crunchbasemonthlylimitunlocker?label=Mozilla%20Users&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
-[![Licence](https://img.shields.io/github/license/Risk333/crunchbase-monthly-limit-unlocker)](https://github.com/Risk333/crunchbase-monthly-limit-unlocker/blob/main/LICENSE.md)
+[![Mozilla Rating](https://img.shields.io/amo/rating/crunchbasemonthlylimitunlocker?label=Firefox%20Rating&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
+[![Mozilla Users](https://img.shields.io/amo/users/crunchbasemonthlylimitunlocker?label=Firefox%20Users&logo=FirefoxBrowser)](https://addons.mozilla.org/en-US/firefox/addon/crunchbasemonthlylimitunlocker/)
+[![License](https://img.shields.io/github/license/Risk333/crunchbase-monthly-limit-unlocker)](https://github.com/Risk333/crunchbase-monthly-limit-unlocker/blob/main/LICENSE.md)
 
-This extension removes the monthly viewing limit on Crunchbase for users with free accounts. It works on both Firefox for Android and Firefox for Desktop.
+This is a small browser extension that removes the “monthly limit reached” overlay shown on Crunchbase pages while browsing.
 
-I know this extension is quite basic - I personally only use Firefox, so I’ve published it exclusively on the Firefox Add-ons store.
+It works by removing a client-side UI element from the page. Nothing more.
 
-If you’d like to use it on other browsers, feel free to port it yourself (it’s pretty easy!), or just open an issue on the GitHub repo.
+## How it works
 
-NOTE: This extension is primarily built for Firefox on Android, since I don't know to remove HTML elements directly  from source page there!
+- Runs only on Crunchbase pages
+- Detects the “monthly limit” overlay
+- Removes that overlay when it appears
 
 ## Requirements
 
-- This extension is useful only when you log in with an account to Crunchbase!
+- You must be logged in to a Crunchbase account for the extension to work
+- Intended for logged-in users using a free Crunchbase account
 
-## Features
+## Browser support
 
-- Removes the monthly viewing limit on Crunchbase for free account users.
+- Firefox Desktop
+- Firefox for Android
+- Chrome
 
-## Installation
+## Privacy Policy
 
-### Firefox 
+This extension does not collect, store, or transmit any user data.
 
-Install from [Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/futurecollab/) webpage
+All functionality runs locally in the browser.  
+No tracking, analytics, or external network communication is used.
 
-or add the Add-on temporarily:
-1. Download the project
-2. In Firefox browser go to the debugging page by typing in url <b>[about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-firefox)</b>
-3. Click on <b>Load Temporary Add-on...</b>
-4. Select a file (e.g., 'manifest.json' file) inside the downloaded git project. Or you can ZIP the contents of the project and select it instead.
+## Disclaimer
+
+This extension does not access paid Crunchbase features or backend data.  
+It only removes a client-side overlay element visible on the page.
 
 ## License
 

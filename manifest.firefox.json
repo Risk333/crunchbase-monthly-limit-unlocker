@@ -1,42 +1,51 @@
 {
     "manifest_version": 2,
     "name": "Crunchbase - Monthly Limit Unlocker",
-    "version": "2025.10.18.2",
+    "version": "2026.1.18.3",
     "description": "Removes the monthly viewing limit on Crunchbase for users with free accounts.",
     "author": "Ravi H M",
     "homepage_url": "https://github.com/Risk333/crunchbase-monthly-limit-unlocker",
     "icons": {
-        "64": "CrunchbaseUnlimited.png"
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png",
+        "64": "icons/icon64.png",
+        "128": "icons/icon128.png"
     },
-    "permissions": [
-        "activeTab"
-    ],
+    "permissions": [],
     "content_scripts": [
         {
             "matches": [
                 "*://*.crunchbase.com/*"
             ],
+            "css": [
+                "content_scripts/style.css"
+            ],
             "js": [
                 "content_scripts/content.js"
             ],
-            "run_at": "document_idle"
+            "run_at": "document_start"
         }
     ],
     "browser_action": {
         "default_icon": {
-            "64": "CrunchbaseUnlimited.png"
+            "16": "icons/icon16.png",
+            "32": "icons/icon32.png",
+            "64": "icons/icon64.png"
         },
         "default_title": "Crunchbase - Monthly Limit Unlocker",
         "default_popup": "browser_action/popup/popup.html"
     },
     "web_accessible_resources": [
-        "CrunchbaseUnlimited.png"
+        "icons/*.png"
     ],
-    
     "browser_specific_settings": {
         "gecko": {
+            "id": "{ccb5235e-e23a-4da9-8530-8dc1ab0ca332}",
             "data_collection_permissions": {
-                "required": ["none"]
+                "required": [
+                    "none"
+                ]
             }
         }
     }

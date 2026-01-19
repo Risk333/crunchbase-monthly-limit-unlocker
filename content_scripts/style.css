@@ -1,0 +1,12 @@
+/* Immediately hide paywall elements */
+paywall,
+.paywall-callout-wrapper,
+.paywall-callout {
+  display: none !important;
+}
+
+/* Ensure scrolling is allowed */
+html,
+body {
+  overflow: auto !important;
+}

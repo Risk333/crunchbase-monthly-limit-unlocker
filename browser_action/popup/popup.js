@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const webBrowser = typeof browser !== "undefined" ? browser : chrome;
+    const api = typeof browser !== 'undefined' ? browser : chrome;
+    const { version } = api.runtime.getManifest();
 
-    // Display extension version
-    const manifestData = webBrowser.runtime.getManifest();
-    document.getElementById("ext-version").textContent = "v" + manifestData.version;
+    document.getElementById('ext-version').textContent = `v${version}`;
 });
